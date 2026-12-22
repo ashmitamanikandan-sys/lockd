@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #020204;
+  --platinum: #f7f7fa;
+  --champagne: #dfc9a6;
+  --warm-gold: #c49a62;
+  --optical-teal: #86a8aa;
+  --silver-muted: #8c919b;
+  --silver-hairline: rgba(226, 232, 240, 0.105);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #020204;
+  color: #f7f7fa;
+  font-family: 'Sora', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+    'Segoe UI Variable', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.wordmark {
+  font-family: 'Instrument Serif', Georgia, serif;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+
+.tabular-clock {
+  font-family: 'Space Grotesk', 'Sora', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: 'tnum' 1, 'lnum' 1, 'ss02' 1;
+  letter-spacing: -0.04em;
+}
+
+.tabular-nums {
+  font-family: 'Space Grotesk', 'Sora', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+}
+
+.smoked-glass {
+  background: rgba(7, 8, 11, 0.54);
+  backdrop-filter: blur(24px) saturate(110%);
+  -webkit-backdrop-filter: blur(24px) saturate(110%);
+  border: 1px solid rgba(226, 232, 240, 0.1);
+}
+
+.smoked-glass-elevated {
+  background: rgba(9, 10, 14, 0.8);
+  backdrop-filter: blur(36px) saturate(120%);
+  -webkit-backdrop-filter: blur(36px) saturate(120%);
+  border: 1px solid rgba(226, 232, 240, 0.145);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.88), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.smoked-dock {
+  background: rgba(7, 8, 11, 0.68);
+  backdrop-filter: blur(32px) saturate(120%);
+  -webkit-backdrop-filter: blur(32px) saturate(120%);
+  border: 1px solid rgba(226, 232, 240, 0.13);
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.diffraction-btn {
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.28s ease, box-shadow 0.28s ease, background-color 0.28s ease;
+}
+
+.diffraction-btn:hover {
+  border-color: rgba(223, 201, 166, 0.42);
+  box-shadow: 0 0 26px rgba(223, 201, 166, 0.14), 0 0 10px rgba(134, 168, 170, 0.1);
+}
+
+.celestial-divider {
+  border-color: rgba(226, 232, 240, 0.09);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(226, 232, 240, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(223, 201, 166, 0.28);
+}
+
+.lockd-input {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(226, 232, 240, 0.11);
+  color: #f7f7fa;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.lockd-input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(223, 201, 166, 0.5);
+}
+
+.lockd-input::placeholder {
+  color: #5e636d;
+}
